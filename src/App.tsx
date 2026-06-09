@@ -34,8 +34,8 @@ import {
 } from 'lucide-react';
 import { Language, LANGUAGES, translations, SectionContent } from './data';
 
-import backdropImage from './assets/images/clinical_backdrop.svg';
-import surgeonImage from './assets/images/surgeon_portrait.svg';
+import backdropImage from './assets/images/clinical_backdrop_1781002716535.png';
+import surgeonImage from './assets/images/surgeon_portrait_1781002734527.png';
 
 export default function App() {
   const [currentLang, setCurrentLang] = useState<Language>('tr');
