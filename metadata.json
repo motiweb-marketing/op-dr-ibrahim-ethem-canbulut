@@ -1,0 +1,6 @@
+{
+  "name": "Op. Dr. İbrahim Ethem Canbulut",
+  "description": "Kadın Hastalıkları, Doğum ve Jinekolojik Onkoloji Uzmanı profesyonel çok dilli web sitesi (TR, AR, DE, RU)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

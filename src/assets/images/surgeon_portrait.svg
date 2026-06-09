@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="portrait" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#283593"/>
+      <stop offset="100%" style="stop-color:#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#portrait)"/>
+  <circle cx="200" cy="160" r="70" fill="#D4AF37" opacity="0.25"/>
+  <ellipse cx="200" cy="380" rx="110" ry="130" fill="#D4AF37" opacity="0.15"/>
+  <text x="200" y="470" text-anchor="middle" fill="#D4AF37" font-family="Georgia, serif" font-size="14" opacity="0.7">Op. Dr. 0brahim Ethem Canbulut</text>
+</svg>
